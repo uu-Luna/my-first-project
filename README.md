@@ -55,7 +55,7 @@
 
 ## 项目结构
 
-```
+
 china-employment-analytics/
 ├── .gitignore
 ├── README.md
@@ -223,3 +223,7 @@ python -m unittest discover -s tests -v
 ```
 
 `final_report.pdf` 通过 LibreOffice Kit 将 `reports/final_report.docx` 导出；需要 Office sidecar。`plot_matplotlib_charts.py` 使用 pandas + matplotlib 生成 PNG/SVG（请使用安装 pandas/matplotlib 的 Python 3.14；本次运行记录见 docs/plotting_environment.md）；`build_dashboard.py` 生成静态看板；`build_final_report.py` 生成 DOCX；`correlation_audit.py` 复算 Spearman。
+
+# my-first-project
+
+ 5972d6151c4198bf1f294a009252abbdef751fc0
