@@ -1,0 +1,16 @@
+﻿region,metric_code,metric_name,standard_value,standard_unit,definition_note,source_url
+四川,graduate_help_rate,2024届离校未就业高校毕业生帮扶就业率,95.2,%,不是全体高校毕业生就业率,http://rst.sc.gov.cn/rst/ghtj/2025/7/21/f602d1c98d074309b3ffcfe7b40451e0.shtml
+四川,graduated_2024_helped,2024届离校未就业高校毕业生帮扶就业,12.28,万人,地方特色,http://rst.sc.gov.cn/rst/ghtj/2025/7/21/f602d1c98d074309b3ffcfe7b40451e0.shtml
+黑龙江,graduated_2024_helped,2024届离校未就业高校毕业生帮扶就业,5.13,万人,地方特色,https://hrss.hlj.gov.cn/hrss/c111780/202503/31819807/files/2024%E5%B9%B4%E5%BA%A6%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E5%92%8C%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E5%8E%85%E7%BB%9F%E8%AE%A1%E5%85%AC%E6%8A%A5.pdf
+四川,graduated_2024_registered_unemployed,2024届离校未就业高校毕业生实名登记,12.89,万人,分母是登记未就业毕业生,http://rst.sc.gov.cn/rst/ghtj/2025/7/21/f602d1c98d074309b3ffcfe7b40451e0.shtml
+黑龙江,graduated_2024_registered_unemployed,2024届离校未就业高校毕业生实名登记,6.42,万人,分母是登记未就业毕业生,https://hrss.hlj.gov.cn/hrss/c111780/202503/31819807/files/2024%E5%B9%B4%E5%BA%A6%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E5%92%8C%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E5%8E%85%E7%BB%9F%E8%AE%A1%E5%85%AC%E6%8A%A5.pdf
+上海,long_term_unemployed_youth_helped,长期失业青年实现就业创业,15819.0,人,地方特色,https://tjj.sh.gov.cn/tjgb/20250324/a7fe18c6d5c24d66bfca89c5bb4cdcfb.html
+四川,youth_internship_participants,青年就业见习人数,2.52,万人,人数，不是岗位数,http://rst.sc.gov.cn/rst/ghtj/2025/7/21/f602d1c98d074309b3ffcfe7b40451e0.shtml
+江苏,youth_internship_participants,青年就业见习人数,6.75,万人,人数，不是岗位数,http://jshrss.jiangsu.gov.cn/art/2025/7/1/art_79039_11592674.html
+浙江,youth_internship_participants,青年就业见习人数,3.51,万人,人数，不是岗位数,https://rlsbt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=96801606ff3142dcb826614679031c9c.pdf
+重庆,youth_internship_participants,青年就业见习人数,3.3,万人,人数，不是岗位数,https://www.cq.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zdmsxx/cjjy/cjjy_ssqk/202510/t20251013_15075861.html
+山东,youth_internship_posts,青年就业见习岗位,16.8,万个,岗位数，不是见习人数,http://hrss.shandong.gov.cn/resource/srst/att/202507/0ecf0fa6-10d1-48ac-b011-aa59afbea29f.docx
+浙江,youth_internship_posts,青年就业见习岗位,12.01,万个,岗位数，不是见习人数,https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2758/site/attach/0/09bdfb68aec04b7e88146dae8a6421d9.pdf
+浙江,youth_internship_posts,青年就业见习岗位,9.46,万个,岗位数，不是见习人数,https://rlsbt.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=96801606ff3142dcb826614679031c9c.pdf
+辽宁,youth_internship_posts,青年就业见习岗位,3.2,万个,岗位数，不是见习人数,https://rst.ln.gov.cn/rst/zxzx/gsgg/2025072509333012448/index.shtml
+安徽,youth_internship_visits,青年就业见习人次,3.91,万人次,人次，不能与人数/岗位数混比,https://hrss.ah.gov.cn/public/6595721/80770446.html

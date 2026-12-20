@@ -1,0 +1,9 @@
+﻿province,year,resident_population_wan,population_16_59_wan,source_id,note
+北京,2024,2183.2,,beijing_stats,年末全市常住人口2183.2万人
+上海,2024,2480.26,,shanghai_stats,至年末，全市常住人口为2480.26万人
+浙江,2024,6670,,zhejiang_stats,年末全省常住人口6670万人
+江苏,2024,8526,,jiangsu_pop,数字看江苏：2024年全省人口8526万人
+山东,2024,10080.17,5785.01,shandong_stats,年末常住人口10080.17万人；16-59岁占57.39%
+湖北,2024,5834,,hubei_stats,年末全省常住人口5834万人
+福建,2024,4193,,fujian_stats,年末常住人口4193万人
+湖南,2024,6539,3822.05,hunan_stats,年末全省常住人口6539万人；16-59岁占58.45%

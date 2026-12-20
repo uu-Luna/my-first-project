@@ -1,0 +1,5 @@
+﻿year,metric_code,value,unit,source_id,derivation_note
+2021,new_urban_employment,1269,万人,nbs_2022,2022年公报载1206万人，比上年少增63万人，反推2021=1269
+2022,new_urban_employment,1206,万人,nbs_2022,原文：全年城镇新增就业1206万人，比上年少增63万人
+2023,new_urban_employment,1244,万人,nbs_2024,2024年公报载1256万人，比上年多增12万人，反推2023=1244
+2024,new_urban_employment,1256,万人,nbs_2024,原文：全年全国城镇新增就业1256万人，比上年多增12万人
